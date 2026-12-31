@@ -16,18 +16,6 @@ contact    : viveksharma12feb@gmail.com
 linkedin   : [linkedin.com/in/viveksharma-dataanalyst](https://linkedin.com/in/viveksharma-dataanalyst)
 
 
-### 👨‍💻 `whoami`
-
-```yaml
-name       : Vivek Sharma
-role       : Data Analyst @ Vected Technologies Pvt. Ltd
-location   : Indore, India
-speciality : Sales Dashboards, KPI Reporting & Business Insights
-tools      : Power BI · DAX · SQL · Microsoft Excel · Python (pandas)
-domains    : Retail · E-Commerce · Executive Sales · Customer Analytics
-mission    : "Turning operational and business data into accurate reports, dashboards, and actionable insights."
-contact    : viveksharma12feb@gmail.com
-linkedin   : [linkedin.com/in/viveksharma-dataanalyst](https://linkedin.com/in/viveksharma-dataanalyst)
 
 ```
 
