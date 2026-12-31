@@ -1,8 +1,3 @@
-Oh nice, now we can see the **entire** layout your friend used—from the banner all the way down to the footer wave.
-
-Here is a complete, **fixed, copy-paste-ready** `README.md` for your profile that matches every single section of her layout (with all the formatting bugs fixed so nothing gets trapped inside a gray box):
-
-* Waving header banner + typing tagline
 * `whoami` block + intro quote
 * **At a Glance** numbers box
 * **Tech Stack & Tools** badges (Power BI, DAX, Excel, SQL, Python, pandas, Git/GitHub)
