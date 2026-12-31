@@ -170,6 +170,25 @@ const vivek = {
 
 ```
 
----
 
 ### 🔗 Connect With Me
+
+<div align="center">
+  <a href="https://github.com/viveksharma-data">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/viveksharma-dataanalyst">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:viveksharma12feb@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:43e97b,50:667eea,100:f093fb&height=100&section=footer" width="100%" />
+  <p>⭐ <i>Thanks for stopping by! If you like my projects, drop a star.</i> ⭐</p>
+  <img src="https://komarev.com/ghpvc/?username=viveksharma-data&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" alt="Profile Views" />
+</div>
