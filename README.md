@@ -14,3 +14,17 @@ domains    : Retail · E-Commerce · Executive Sales · Customer Analytics
 mission    : "Turning operational and business data into accurate reports, dashboards, and actionable insights."
 contact    : viveksharma12feb@gmail.com
 linkedin   : [linkedin.com/in/viveksharma-dataanalyst](https://linkedin.com/in/viveksharma-dataanalyst)
+
+✨ I turn raw business data into clean models, structured SQL queries, and interactive Power BI & Excel dashboards that help decision-makers act with confidence.
+
+📊 At a Glance
+
++-------------------------------------------------------------------+
+|                        VIVEK — BY NUMBERS                         |
++-------------------------------------------------------------------+
+| 📁  4+        Public Data Analytics portfolio repositories        |
+| 📊  3+        Interactive Power BI & Excel dashboards built       |
+| 🗄️  SQL       Retail customer behavior & business query analysis  |
+| 🐍  Python    Data cleaning & reporting workflows with pandas     |
+| 🏢  Exp       Operational & business reporting @ Vected Tech      |
++-------------------------------------------------------------------+
