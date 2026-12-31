@@ -1,19 +1,3 @@
-* `whoami` block + intro quote
-* **At a Glance** numbers box
-* **Tech Stack & Tools** badges (Power BI, DAX, Excel, SQL, Python, pandas, Git/GitHub)
-* **Featured Projects** in a 2×2 card grid with badges and links to your 4 repos
-* **What I Do** table
-* **GitHub Stats** + **Most Used Languages** cards
-* **Let's Work Together** JavaScript-style block
-* **Connect With Me** badges + footer wave
-
-### How to use it
-
-1. Click the **pencil icon (✏️)** on `viveksharma-data / README.md`.
-2. Select everything (`Ctrl + A`) and delete it (`Backspace`).
-3. Copy and paste the **entire block** below.
-4. Click **Commit changes...** → **Commit changes**, then refresh your profile page (`F5`).
-
 ```markdown
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Vivek%20Sharma&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20|%20Power%20BI%20|%20SQL%20|%20Excel%20|%20Python&descAlignY=60&descSize=18" width="100%" />
@@ -105,5 +89,3 @@ const vivek = {
 ---
 
 ### 🔗 Connect With Me
-
-Paste it in, commit, and refresh—if any single section looks off, send a screenshot and I'll tweak it right away!
