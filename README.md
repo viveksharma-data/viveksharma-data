@@ -1,13 +1,3 @@
-```markdown
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Vivek%20Sharma&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20|%20Power%20BI%20|%20SQL%20|%20Excel%20|%20Python&descAlignY=60&descSize=18" width="100%" />
-
-  <br/>
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2C5364&center=true&vCenter=true&width=500&lines=Open+to+Data+Analyst+Opportunities;Turning+Data+into+Actionable+Insights;Power+BI+%7C+SQL+%7C+Excel+%7C+Python" alt="Typing SVG" />
-</div>
-
----
 
 ### 👨‍💻 `whoami`
 
