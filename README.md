@@ -72,6 +72,54 @@ linkedin   : [linkedin.com/in/viveksharma-dataanalyst](https://linkedin.com/in/v
 ---
 
 ### ⚡ Featured Projects
+### ⚡ Featured Projects
+
+#### 📊 Power BI, SQL & Excel Analytics Solutions
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 Executive Sales Dashboard</h4>
+      <p>Interactive Power BI dashboard analyzing <b>revenue, profit, sales trends</b>, and overall business performance. Built with dynamic DAX measures, KPI tracking, and executive-ready visuals for decision-makers.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+        <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+        <img src="https://img.shields.io/badge/Power%20Query-1D6F42?style=flat-square&logo=microsoft&logoColor=white" />
+      </p>
+      <a href="https://github.com/viveksharma-data/Power-BI-Executive-Sales-Dashboard">🔗 View Project</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏬 Madhav Store Sales Dashboard</h4>
+      <p>Interactive retail sales analysis dashboard tracking <b>category performance, regional sales trends</b>, and key store KPIs to uncover high-performing products and profit margins.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+        <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+      </p>
+      <a href="https://github.com/viveksharma-data/Power-BI-Madhav-Store-Sales-Dashboard">🔗 View Project</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛍️ Customer Shopping Behaviour Analysis</h4>
+      <p>End-to-end retail analytics project combining <b>SQL business queries</b> with an interactive <b>Power BI dashboard</b> to analyze customer segments, purchasing patterns, and shopping behavior.</p>
+      <p>
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+      </p>
+      <a href="https://github.com/viveksharma-data/customer-shopping-behaviour-analysis">🔗 View Project</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📈 Excel Store Analytics Project</h4>
+      <p>Store sales analysis dashboard built in <b>Microsoft Excel</b> featuring data cleaning, date-wise/month-wise summaries, pivot tables, slicers, and KPI tracking for retail operations.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Analytics-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+      </p>
+      <a href="https://github.com/viveksharma-data/Excel-Data-Analytics-Store-Project">🔗 View Project</a>
+    </td>
+  </tr>
+</table>
+
 
 ---
 
