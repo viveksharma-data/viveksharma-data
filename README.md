@@ -72,7 +72,6 @@ linkedin   : [linkedin.com/in/viveksharma-dataanalyst](https://linkedin.com/in/v
 ---
 
 ### ⚡ Featured Projects
-### ⚡ Featured Projects
 
 #### 📊 Power BI, SQL & Excel Analytics Solutions
 
@@ -133,9 +132,30 @@ linkedin   : [linkedin.com/in/viveksharma-dataanalyst](https://linkedin.com/in/v
 | **Power BI & DAX** | KPIs, calculated measures, profit margins, AOV, interactive executive reports |
 | **Data Storytelling** | Translating raw operational records into clear, actionable business insights |
 
+
+---
+
+### 💼 Experience & Education
+
+* 📝 **Data Analyst, Vected Technologies Pvt. Ltd** (Indore): Operational and business reporting, interactive Power BI & Excel dashboards, SQL analysis, and KPI tracking.
+* 🎓 **[Your Degree, e.g., B.Tech / BCA / B.Com]**, [College Name] ([Start Year] – [End Year]).
+
+---
+
+### 🏅 Certifications & Awards
+
+* 🎓 [Add any certification here — e.g., Microsoft Power BI Data Analyst / Excel Certification]
+* 🥈 [Add any badge or course here — e.g., HackerRank SQL Badge / Google Data Analytics]
+
 ---
 
 ### 🔭 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=viveksharma-data&show_icons=true&theme=radical&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=viveksharma-data&layout=compact&theme=radical&hide_border=true" height="165" />
+</div>
+
 
 ---
 
